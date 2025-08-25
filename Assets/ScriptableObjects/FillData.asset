@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffdc089d922efcb418389de33771c2d3, type: 3}
+  m_Name: FillData
+  m_EditorClassIdentifier: 
+  moveSpeed: 12
+  itemGap: -1
+  fillCapacity: 0000000002000000040000000c000000
+  fillItems:
+  - {fileID: 2678753029725409552, guid: e94e330ba80c76446b6983fcd0236a4c, type: 3}
+  - {fileID: 2678753029725409552, guid: 41d28b8c86731994981f87c474d2eb74, type: 3}
+  - {fileID: 2678753029725409552, guid: 8df578c66a8b3c64bb89bd435853826c, type: 3}
+  - {fileID: 2678753029725409552, guid: 0811f17ab34dfeb468912323a06f5bcb, type: 3}
